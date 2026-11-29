@@ -28,6 +28,7 @@ This repository contains solution of leetcode DSA problems
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/himanshuurawat/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/himanshuurawat/leetcode-solution/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/himanshuurawat/leetcode-solution/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/himanshuurawat/leetcode-solution/tree/master/0189-rotate-array) |
@@ -69,6 +70,7 @@ This repository contains solution of leetcode DSA problems
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/himanshuurawat/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/himanshuurawat/leetcode-solution/tree/master/0217-contains-duplicate) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/himanshuurawat/leetcode-solution/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Bit Manipulation
@@ -78,6 +80,7 @@ This repository contains solution of leetcode DSA problems
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/himanshuurawat/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0151-reverse-words-in-a-string](https://github.com/himanshuurawat/leetcode-solution/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/himanshuurawat/leetcode-solution/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/himanshuurawat/leetcode-solution/tree/master/0392-is-subsequence) |
